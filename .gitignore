@@ -1,0 +1,20 @@
+# 1. Python virtual environment
+.venv
+
+# 2. Recorded data: ignore everything inside, but keep the folder itself
+data/*
+!data/.gitkeep
+
+# 3. colcon build artefacts. colcon creates three folders next to src/:
+#    one where it compiles, one where it installs, one for its logs
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# 4. Python cache: a folder Python creates next to your .py files,
+#    and the compiled-bytecode files inside it
+__pycache__/
+*.pyc
+
+# 5. Training outputs / checkpoints
+outputs/
