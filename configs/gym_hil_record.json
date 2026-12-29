@@ -1,0 +1,18 @@
+{
+  "env": {
+    
+    "name": "gym_hil",
+    "task": "PandaPickCubeKeyboardRandom-v0",
+    "fps": 10
+  },
+  "dataset": {
+    "repo_id": "local/gym_hil_practice",
+    "root": "data/gym_hil_practice_2",
+    "task": "pick up the cube",
+    "num_episodes_to_record": 2,
+    "replay_episode": null,
+    "push_to_hub": false
+  },
+  "mode": "record",
+  "device": "cuda"
+}
