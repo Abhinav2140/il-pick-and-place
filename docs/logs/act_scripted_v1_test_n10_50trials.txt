@@ -1,0 +1,54 @@
+Loading weights from local directory
+seed 10000: SUCCESS  steps= 31  cube_start=(0.409, -0.098)  closest_xy=  7.7 mm  gripper_max=255.0  max_lift= 8.4 cm
+seed 10001: SUCCESS  steps= 37  cube_start=(0.461, -0.115)  closest_xy=  3.1 mm  gripper_max=255.0  max_lift= 8.7 cm
+seed 10002: SUCCESS  steps=259  cube_start=(0.390, +0.101)  closest_xy=  0.9 mm  gripper_max=255.0  max_lift= 8.9 cm
+seed 10003: SUCCESS  steps= 29  cube_start=(0.484, +0.024)  closest_xy=  0.7 mm  gripper_max=255.0  max_lift= 9.9 cm
+seed 10004: SUCCESS  steps= 47  cube_start=(0.341, -0.079)  closest_xy=  2.5 mm  gripper_max=255.0  max_lift= 8.9 cm
+seed 10005: SUCCESS  steps=158  cube_start=(0.309, -0.141)  closest_xy=  0.6 mm  gripper_max=255.0  max_lift= 9.5 cm
+seed 10006: SUCCESS  steps=140  cube_start=(0.488, +0.077)  closest_xy=  3.8 mm  gripper_max=255.0  max_lift= 9.4 cm
+seed 10007: SUCCESS  steps= 61  cube_start=(0.328, +0.060)  closest_xy=  1.7 mm  gripper_max=255.0  max_lift= 9.9 cm
+seed 10008: fail     steps=300  cube_start=(0.484, -0.148)  closest_xy= 98.9 mm  gripper_max=255.0  max_lift= 0.0 cm
+seed 10009: SUCCESS  steps= 34  cube_start=(0.332, +0.004)  closest_xy=  4.2 mm  gripper_max=255.0  max_lift= 8.5 cm
+seed 10010: SUCCESS  steps=104  cube_start=(0.311, -0.127)  closest_xy=  1.3 mm  gripper_max=255.0  max_lift= 9.2 cm
+seed 10011: SUCCESS  steps= 38  cube_start=(0.411, -0.043)  closest_xy=  3.1 mm  gripper_max=255.0  max_lift= 9.0 cm
+seed 10012: SUCCESS  steps= 25  cube_start=(0.395, -0.013)  closest_xy=  6.5 mm  gripper_max=255.0  max_lift= 8.3 cm
+seed 10013: SUCCESS  steps= 48  cube_start=(0.431, +0.013)  closest_xy=  5.6 mm  gripper_max=255.0  max_lift= 8.5 cm
+seed 10014: SUCCESS  steps= 39  cube_start=(0.449, +0.137)  closest_xy=  0.6 mm  gripper_max=255.0  max_lift= 8.0 cm
+seed 10015: SUCCESS  steps=218  cube_start=(0.426, -0.108)  closest_xy=  0.4 mm  gripper_max=255.0  max_lift= 9.6 cm
+seed 10016: SUCCESS  steps= 41  cube_start=(0.370, +0.086)  closest_xy=  4.6 mm  gripper_max=255.0  max_lift= 9.4 cm
+seed 10017: SUCCESS  steps= 51  cube_start=(0.302, +0.006)  closest_xy=  6.1 mm  gripper_max=255.0  max_lift= 9.1 cm
+seed 10018: SUCCESS  steps= 41  cube_start=(0.452, +0.071)  closest_xy=  2.9 mm  gripper_max=255.0  max_lift= 9.0 cm
+seed 10019: SUCCESS  steps= 29  cube_start=(0.396, -0.082)  closest_xy=  3.5 mm  gripper_max=255.0  max_lift= 9.0 cm
+seed 10020: SUCCESS  steps= 87  cube_start=(0.330, -0.090)  closest_xy=  0.8 mm  gripper_max=255.0  max_lift= 8.0 cm
+seed 10021: SUCCESS  steps= 38  cube_start=(0.458, -0.111)  closest_xy=  2.1 mm  gripper_max=255.0  max_lift= 9.6 cm
+seed 10022: SUCCESS  steps= 30  cube_start=(0.353, -0.083)  closest_xy=  4.5 mm  gripper_max=255.0  max_lift= 9.2 cm
+seed 10023: SUCCESS  steps= 40  cube_start=(0.361, +0.115)  closest_xy=  3.4 mm  gripper_max=255.0  max_lift= 9.5 cm
+seed 10024: SUCCESS  steps= 76  cube_start=(0.455, -0.034)  closest_xy=  1.5 mm  gripper_max=255.0  max_lift= 9.2 cm
+seed 10025: SUCCESS  steps= 59  cube_start=(0.430, -0.018)  closest_xy=  4.4 mm  gripper_max=255.0  max_lift= 7.6 cm
+seed 10026: SUCCESS  steps= 70  cube_start=(0.445, -0.076)  closest_xy=  1.1 mm  gripper_max=255.0  max_lift= 7.7 cm
+seed 10027: SUCCESS  steps= 47  cube_start=(0.359, -0.028)  closest_xy=  1.5 mm  gripper_max=255.0  max_lift= 8.5 cm
+seed 10028: SUCCESS  steps= 27  cube_start=(0.351, -0.105)  closest_xy=  0.8 mm  gripper_max=255.0  max_lift= 9.6 cm
+seed 10029: SUCCESS  steps= 31  cube_start=(0.398, -0.008)  closest_xy=  4.2 mm  gripper_max=255.0  max_lift= 8.4 cm
+seed 10030: SUCCESS  steps= 38  cube_start=(0.459, -0.086)  closest_xy=  3.0 mm  gripper_max=255.0  max_lift= 8.6 cm
+seed 10031: SUCCESS  steps= 34  cube_start=(0.352, -0.132)  closest_xy=  1.0 mm  gripper_max=255.0  max_lift= 8.4 cm
+seed 10032: SUCCESS  steps= 31  cube_start=(0.444, +0.025)  closest_xy=  3.3 mm  gripper_max=255.0  max_lift= 8.8 cm
+seed 10033: SUCCESS  steps= 29  cube_start=(0.384, +0.012)  closest_xy=  2.4 mm  gripper_max=255.0  max_lift=10.0 cm
+seed 10034: SUCCESS  steps= 37  cube_start=(0.367, +0.051)  closest_xy=  0.9 mm  gripper_max=255.0  max_lift= 8.2 cm
+seed 10035: fail     steps=300  cube_start=(0.341, +0.109)  closest_xy=  6.1 mm  gripper_max=  0.0  max_lift= 0.0 cm
+seed 10036: SUCCESS  steps= 42  cube_start=(0.459, +0.134)  closest_xy=  1.1 mm  gripper_max=255.0  max_lift= 9.7 cm
+seed 10037: SUCCESS  steps= 29  cube_start=(0.389, -0.018)  closest_xy=  1.9 mm  gripper_max=255.0  max_lift= 8.4 cm
+seed 10038: SUCCESS  steps= 28  cube_start=(0.353, -0.103)  closest_xy=  2.3 mm  gripper_max=255.0  max_lift= 9.1 cm
+seed 10039: SUCCESS  steps= 39  cube_start=(0.338, -0.079)  closest_xy=  2.0 mm  gripper_max=255.0  max_lift= 9.3 cm
+seed 10040: SUCCESS  steps= 28  cube_start=(0.479, -0.032)  closest_xy=  1.5 mm  gripper_max=255.0  max_lift=10.0 cm
+seed 10041: SUCCESS  steps= 27  cube_start=(0.398, -0.103)  closest_xy=  0.6 mm  gripper_max=255.0  max_lift= 8.0 cm
+seed 10042: SUCCESS  steps= 39  cube_start=(0.430, -0.063)  closest_xy=  9.3 mm  gripper_max=255.0  max_lift= 7.7 cm
+seed 10043: SUCCESS  steps= 29  cube_start=(0.376, -0.011)  closest_xy=  0.0 mm  gripper_max=255.0  max_lift= 9.4 cm
+seed 10044: SUCCESS  steps= 39  cube_start=(0.375, -0.032)  closest_xy=  3.4 mm  gripper_max=255.0  max_lift= 9.9 cm
+seed 10045: SUCCESS  steps= 27  cube_start=(0.369, -0.078)  closest_xy=  4.5 mm  gripper_max=255.0  max_lift= 8.0 cm
+seed 10046: fail     steps=300  cube_start=(0.460, -0.137)  closest_xy= 76.9 mm  gripper_max=255.0  max_lift= 0.0 cm
+seed 10047: SUCCESS  steps= 40  cube_start=(0.473, +0.150)  closest_xy=  4.8 mm  gripper_max=255.0  max_lift= 7.9 cm
+seed 10048: SUCCESS  steps= 41  cube_start=(0.460, +0.133)  closest_xy=  1.1 mm  gripper_max=255.0  max_lift= 8.1 cm
+seed 10049: SUCCESS  steps= 31  cube_start=(0.474, +0.076)  closest_xy=  6.0 mm  gripper_max=255.0  max_lift= 9.0 cm
+
+success rate: 47/50
+steps to success: mean 54.1, min 25, max 259

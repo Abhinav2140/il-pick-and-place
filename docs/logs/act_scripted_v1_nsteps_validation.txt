@@ -1,0 +1,15 @@
+=== n_action_steps 2 (validation seeds) ===
+success rate: 17/20
+steps to success: mean 106.6, min 24, max 237
+=== n_action_steps 3 (validation seeds) ===
+success rate: 15/20
+steps to success: mean 75.0, min 25, max 281
+=== n_action_steps 5 (validation seeds) ===
+success rate: 18/20
+steps to success: mean 75.7, min 27, max 222
+=== n_action_steps 10 (validation seeds) ===
+success rate: 18/20
+steps to success: mean 59.8, min 26, max 235
+=== n_action_steps 20 (validation seeds) ===
+success rate: 14/20
+steps to success: mean 46.6, min 27, max 167
