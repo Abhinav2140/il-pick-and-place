@@ -22,3 +22,12 @@ imitating a scripted expert, then measure how well it works and why it fails.
 - Ubuntu 24.04, ROS 2 Jazzy, NVIDIA GPU
 - Python environment in `.venv` with LeRobot 0.7.0 and gym_hil 0.1.14
 
+
+## Datasets
+
+The recorded demonstrations are attached to the [phase-a-datasets release](https://github.com/Abhinav2140/il-pick-and-place/releases/tag/phase-a-datasets):
+
+- `scripted_demos_v1.zip`: 50 scripted episodes, used to train the final model
+- `gym_hil_demos_v1.zip`, `gym_hil_demos_v2.zip`: teleoperated demonstrations from the early experiments
+
+Unzip them into `data/` to reproduce the results.
